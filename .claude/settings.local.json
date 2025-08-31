@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/home/vitorpy/code/borg-core/**)",
+      "Read(/home/vitorpy/code/borg-core/**)",
+      "Read(/home/vitorpy/code/borg-core/src/**)",
+      "Read(/home/vitorpy/code/borg-core/**)",
+      "Read(/home/vitorpy/code/borg-core/src/**)",
+      "Read(/home/vitorpy/code/borg-core/src/interfaces/**)",
+      "Read(/home/vitorpy/code/borg-core/src/implants/**)",
+      "Read(/home/vitorpy/code/borg-core/src/libs/**)",
+      "Read(/home/vitorpy/code/borg-core/src/implants/**)",
+      "Read(/home/vitorpy/code/borg-core/src/implants/**)",
+      "Read(/home/vitorpy/code/borg-core/src/libs/conditions/**)",
+      "Bash(mkdir:*)",
+      "Bash(git clone:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
